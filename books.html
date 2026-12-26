@@ -1,0 +1,90 @@
+
+<html>
+<head>
+<title>Books - Ithra Library</title>
+    <link rel="stylesheet"href="sty.css">
+
+
+</head>
+<body>
+<header>
+<img src="the logo.jpg" alt="Ithra Logo" width="100">
+<nav>
+<ul>
+<li><a href="home.html">Home</a></li>
+<li><a href="aboutus.html">About Us</a></li>
+<li><a href="books.html">Books</a></li>
+<li><a href="signin.html">Sign In</a></li>
+</ul>
+</nav>
+</header>
+<h1>Book List</h1>
+
+<!-- color picker -->
+<label>Pick Background Color:</label>
+<input type="color" onchange="changeTableColor(this.value)">
+<table border="1" class = "tblback">
+<tr>
+<th>Title</th>
+<th>Author</th>
+<th>Genre</th>
+<th>Year</th>
+</tr>
+<tr>
+<td>The Alchemist</td>
+<td>Paulo Coelho</td>
+<td>Fiction</td>
+<td>1988</td>
+</tr>
+<tr>
+<td>Sapiens</td>
+<td>Yuval Noah Harari</td>
+<td>Non-Fiction</td>
+<td>2011</td>
+</tr>
+
+    <tr>
+      <td>Renewable Energy Research</td>
+      <td>Dr. Khaled Al-Saadi</td>
+      <td>Research</td>
+      <td>2022</td>
+    </tr>
+    <tr>
+      <td>Journey to the Center of the Earth</td>
+      <td>Jules Verne</td>
+      <td>Scientific Book</td>
+      <td>1871</td>
+    </tr>
+    <tr>
+      <td>Chaos of the Senses</td>
+      <td>Ahlam Mosteghanemi</td>
+      <td>Novel</td>
+      <td>1997</td>
+    </tr>
+    <tr>
+      <td>My Beautiful Colors</td>
+      <td>Mona Al-Shammari</td>
+      <td>Children's Book</td>
+      <td>2016</td>
+    </tr>
+    <tr>
+      <td>Artificial Intelligence Research</td>
+      <td>Dr. Nasser Al-Qahtani</td>
+      <td>Research</td>
+      <td>2023</td>
+    </tr>
+</table>
+<footer>
+<p>© 2025 Ithra Library. All rights reserved.</p>
+</footer>
+
+<script>
+       function changeTableColor(color) {
+        const table = document.querySelector('.tblback');
+        table.style.backgroundColor = color;
+    }
+	
+    </script>
+	
+	</body>
+</html>

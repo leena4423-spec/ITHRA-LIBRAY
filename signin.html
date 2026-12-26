@@ -1,0 +1,51 @@
+
+<html>
+<head>
+<title>Sign In - Ithra Library</title>
+    <link rel="stylesheet"href="sty.css">
+
+</head>
+<body>
+
+<!--onmousedown and onmouseup-->
+
+<script>
+function pressEffect() {
+document.getElementById("signinBox").style.backgroundColor = "#e0f7fa";
+}
+function releaseEffect() {
+document.getElementById("signinBox").style.backgroundColor = "white";
+}
+</script>
+
+<header>
+<img src="the logo.jpg" alt="Ithra Logo" width="100">
+
+<nav>
+<ul>
+<li><a href="home.html">Home</a></li>
+<li><a href="aboutus.html">About Us</a></li>
+<li><a href="books.html">Books</a></li>
+<li><a href="signin.html">Sign In</a></li>
+</ul>
+</nav>
+</header>
+<h1>Sign In</h1>
+
+<!--onmousedown and onmouseup-->
+<div id="signinBox" onmousedown="pressEffect()" onmouseup="releaseEffect()">
+<form>
+<label>Email or Username: <input type="text" name="email">
+</label><br>
+<label>Password: <input type="password" name="password">
+</label><br>
+<button type="submit">Sign In</button>
+</form>
+</div>
+
+<p><a href="signup.html">Don't have an account? Sign up here.</a></p>
+<footer>
+<p>© 2025 Ithra Library. All rights reserved.</p>
+</footer>
+</body>
+</html>
